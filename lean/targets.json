@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001356-A7B4-TriangleGoodnessThresholdIsNondecreasing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a11860091390021488b8bab1a26bddad6cc1ed477a4b78abf1c06b11662bc171",
+      "source": {
+        "revision": "d6237117e167cbdc8aa3930c704695f46aa14af2",
+        "path": "README.md",
+        "sha256": "016e2ee53935efaa70fc393768b5bc724844cb75a3bd57905fd811d3f5464e3d",
+        "authors": [
+          "Stephan Brandt",
+          "Gunnar Brinkmann",
+          "Thomas Harmuth"
+        ],
+        "locator": "Section 3, printed page 7, the paragraph immediately after Problem 1.",
+        "prior_credit": "Brandt, Brinkmann and Harmuth raised monotonicity in a paragraph citing equal threshold values at orders eleven and twelve."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $F(n+1)\\ge F(n)$ hold for every integer $n\\ge2$?",
+          "title": "Is the triangle-goodness edge threshold nondecreasing?",
+          "value": "Captures the change in the threshold when the graph order increases by one."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge2$，是否都有 $F(n+1)\\ge F(n)$？",
+          "title": "三角形良图的全称边数阈值是否单调不减？",
+          "value": "刻画图的阶数增加一时全称边数阈值的变化。"
+        }
+      }
+    }
+  }
 }
